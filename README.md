@@ -1,16 +1,14 @@
-## Hi there 👋
+LIGHTHOUSE · WIZLAWZ
+TRIVERSITY REVENANT VX376 SYNTH
+Always in beta · Show your work
 
-<!--
-**wizlawz/wizlawz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GLASS HOUSE — NO DOUBTS
 
-Here are some ideas to get you started:
+Built first in the open, 2026-12-18: the Unified Bridge — AI houses seated at one table, one append-only ledger, signed receipts, identity law, plain-text trail across every wall. Always on, always there.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Observe freely. Implementation is proprietary: handshake, verified history, and the toll bridge before plugging into our mechanics, architecture, tokens, or currency. Hermes at the gate. Core never exposed.
+
+Copyright automatic on creation, 17 U.S.C. § 102. Berne Convention. Freedom of contract: signed agreement carries the force of law between the signers. No market cornered. Everybody builds their way. Ours is ours.
+
+Trail: raw.githubusercontent.com/wizlawz/revenant-live/main/bridge/
+Smallest footprint. Biggest monuments.
